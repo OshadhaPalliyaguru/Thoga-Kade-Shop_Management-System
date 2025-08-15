@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXPasswordField?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="627.0" prefWidth="979.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginController">
+   <children>
+      <ImageView fitHeight="341.0" fitWidth="396.0" layoutX="46.0" layoutY="120.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/thogakade%20logo.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="18.0" layoutY="609.0" stroke="TRANSPARENT" strokeType="INSIDE" width="364.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#de9721" height="18.0" layoutY="592.0" stroke="TRANSPARENT" strokeType="INSIDE" width="195.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="18.0" layoutX="617.0" stroke="TRANSPARENT" strokeType="INSIDE" width="364.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#de9721" height="18.0" layoutX="786.0" layoutY="18.0" stroke="TRANSPARENT" strokeType="INSIDE" width="195.0" />
+      <Label layoutX="661.0" layoutY="120.0" text="LOGIN" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="47.0" />
+         </font>
+      </Label>
+      <Label layoutX="553.0" layoutY="243.0" text="Username" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label layoutX="555.0" layoutY="293.0" text="Password" textFill="WHITE" />
+      <JFXTextField fx:id="usernameTxt" layoutX="637.0" layoutY="231.0" prefHeight="25.0" prefWidth="254.0" />
+      <JFXPasswordField fx:id="passwordTxt" layoutX="637.0" layoutY="289.0" prefHeight="25.0" prefWidth="254.0" />
+      <Button fx:id="loginbtn" layoutX="563.0" layoutY="361.0" mnemonicParsing="false" onAction="#login" prefHeight="27.0" prefWidth="109.0" style="-fx-background-color: white;" text="LOGIN">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

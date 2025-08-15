@@ -1,0 +1,25 @@
+package model;
+
+import lombok.*;
+
+import java.time.LocalDate;
+
+@Setter
+@Getter
+@NoArgsConstructor
+@AllArgsConstructor
+@ToString
+
+
+public class CustomerInfo {
+
+    private String custId;
+    private String title;
+    private String name;
+    private LocalDate dob;
+    private double salary;
+    private String address;
+    private String city;
+    private  String province;
+    private String postalcode;
+}
